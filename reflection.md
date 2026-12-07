@@ -4,12 +4,12 @@
 
 | File | Selection | Counties | Poverty percentage |
 |---|---|---|---|
-| task2_a.ops | High school or higher < 80% | ___ | ___ % |
-| task2_b.ops | Bachelor's degree or higher > 40% | ___ | ___ % |
-| task2_c.ops | Hispanic or Latino > 40% | ___ | ___ % |
-| task2_d.ops | Hispanic or Latino < 40% | ___ | ___ % |
+| task2_a.ops | High school or higher < 80% | 767 (pop. 54,757,562) | 21.10 % |
+| task2_b.ops | Bachelor's degree or higher > 40% | 124 (pop. 47,782,948) | 11.07 % |
+| task2_c.ops | Hispanic or Latino > 40% | 145 (pop. 38,898,607) | 19.80 % |
+| task2_d.ops | Hispanic or Latino < 40% | 2,997 (pop. 279,938,913) | 14.75 % |
 
-If a selection has no population, its percentage is undefined.
+Counties with lower high school completion had a much higher combined poverty rate (21.1%) than counties with high bachelor's completion (11.1%). Counties above 40% Hispanic or Latino had a higher combined poverty rate (19.8%) than counties below 40% (14.7%). None of the selections were empty, so every percentage is defined.
 
 ## What each result measures
 
