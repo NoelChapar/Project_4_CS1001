@@ -6,7 +6,7 @@ class CountyDemographics:
     # input: the county's ethnicities demographics data as a dictionary
     # input: the county's income demographics data as a dictionary
     # input: the county's population demographics data as a dictionary
-    # input: the county's state as a string
+    # input: the cotttunty's state as a string
     def __init__(self,
                   age: dict[str,float],
                   county: str,
